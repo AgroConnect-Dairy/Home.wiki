@@ -41,13 +41,13 @@ Occasionally a data element definition refers to a specific code list (enumerati
 
 Documentation:
 
-* Enterprise Architect source file eDAIRY class model
-* Class diagram eDAIRY Delivery message 
-* Class diagram eDAIRY Quality message 
-* Class diagram eDAIRY Invoice message
-* eDAIRY Class Model, pdf-report
-* eDAIRY Class Model, htm-version. After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
-* eDAIRY code lists
+* [Enterprise Architect source file eDAIRY class model](http://www.agroconnect.nl/LinkClick.aspx?fileticket=qWLD8XbJB7k%3d&portalid=10)
+> * [Class diagram eDAIRY Delivery message](http://www.agroconnect.nl/LinkClick.aspx?fileticket=9WQVuq65vNw%3d&portalid=10)
+> * [Class diagram eDAIRY Quality message](http://www.agroconnect.nl/LinkClick.aspx?fileticket=SvhNKyHHPXE%3d&portalid=10)
+> * [Class diagram eDAIRY Invoice message](http://www.agroconnect.nl/LinkClick.aspx?fileticket=kq7B3GSy4HU%3d&portalid=10)
+* [eDAIRY Class Model, pdf-report](http://www.agroconnect.nl/LinkClick.aspx?fileticket=FXyKYcVAeUM%3d&portalid=10)
+* [eDAIRY Class Model, htm-version](https://www.dropbox.com/s/yquw90hp9s5oq3i/20210104%2CeDAIRY%20Class%20Model%20html.zip?dl=0). After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
+* [eDAIRY code lists](http://www.agroconnect.nl/LinkClick.aspx?fileticket=VKHI6g2Pxw4%3d&portalid=10)
 
 ## eDAIRY architecture
 It is agreed is that different dairy companies support exactly the same REST Json calls to publish and gather their data, but they are free in how their web-services should be approached; via an intermediate platform or peer-to-peer. For the Dutch situation several dairy companies use the cloud routing service JoinData to allow third party applications to retrieve data, other dairy companies might allow a direct connection to their web services.
