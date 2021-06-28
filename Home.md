@@ -6,13 +6,10 @@ Welcome to the eDAIRY GitHub Wiki home page.
 eDAIRY is developed in The Nederlands as a standard interface for data exchange with dairy companies.
 The eDAIRY REST Json interface is to be used for digital machine-to-machine data exchange with dairy companies (cow milk as well as goat milk), for instance between:
 
-the farmer’s management information system (FMIS) and the dairy company
-
-the farmer's accountant and the dairy company
-
-the farmer’s feed supplier and the dairy company
-
-the farmer’s breeding organisation and the dairy company
+* the farmer’s management information system (FMIS) and the dairy company
+* the farmer's accountant and the dairy company
+* the farmer’s feed supplier and the dairy company
+* the farmer’s breeding organisation and the dairy company
 
 eDAIRY message types
 To be able to provide the DAIRY data, depending on the role and the permissions of the requesting party, three different message types are specified:
