@@ -110,32 +110,24 @@ The dairy data are provided by either:
 1. Elda (goat milk)
 1. Qlip (Partico members and other dairy companies)
 
-In case of RFC:
+### In case of RFC
 RFC makes use of JoinData to exchange data with third parties.
 
-As a data consumer solution provider, make sure you are connected to JoinData. If not so, contact JoinData to get connected.
+* As a data consumer solution provider, make sure you are connected to JoinData. If not so, contact JoinData to get connected.
+* As a data consumer solution provider, make sure that your clients are connected to JoinData. If they are not, inform them to contact JoinData to get connected.
+* As a data consumer solution provider, use JoinData to get the clients permissions to exchange the clients data between the application of the solution provider and the dairy company.
+* If there are existing EDI-Zuivel permissions that need to be transferred to JoinData eDAIRY permissions, then there is the option to import the existing permissions batch-wise into the JoinData register. Please contact JoinData about the exact procedure to do so.
+* Be aware of the fact that the eDAIRY web-services provide a set separate API’s to GET or POST data (Delivery, Quality, Invoice, FocusPlanet, etc.). The client needs to give the data consumer solution provider separate permissions for each of these API’s.
+* As a data consumer solution provider, implement the standard eDAIRY REST Json interface:
+* Study the documentation and specifications as mentioned on this web-page. If there are any questions, contact the AgroConnect-support service.
+* As a solution provider, develop the API connection.
+* As a solution provider contact JoinData to get instructions about the Development, Testing, Acceptance and Production (DTAP) process; schedule these phases.
 
-As a data consumer solution provider, make sure that your clients are connected to JoinData. If they are not, inform them to contact JoinData to get connected.
-
-As a data consumer solution provider, use JoinData to get the clients permissions to exchange the clients data between the application of the solution provider and the dairy company.
-
-If there are existing EDI-Zuivel permissions that need to be transferred to JoinData eDAIRY permissions, then there is the option to import the existing permissions batch-wise into the JoinData register. Please contact JoinData about the exact procedure to do so.
-
-Be aware of the fact that the eDAIRY web-services provide a set separate API’s to GET or POST data (Delivery, Quality, Invoice, FocusPlanet, etc.). The client needs to give the data consumer solution provider separate permissions for each of these API’s.
-
-As a data consumer solution provider, implement the standard eDAIRY REST Json interface:
-
-Study the documentation and specifications as mentioned on this web-page. If there are any questions, contact the AgroConnect-support service.
-
-As a solution provider, develop the API connection.
-
-As a solution provider contact JoinData to get instructions about the Development, Testing, Acceptance and Production (DTAP) process; schedule these phases.
-
-In case of Qlip:
+### In case of Qlip
 
 …..
 
-In case of Elda:
+### In case of Elda
 
 …..
 
