@@ -1,7 +1,8 @@
 Welcome to the eDAIRY GitHub Wiki home page.
 
-Introduction, background
-The use case
+# Introduction, background
+
+## The use case
 eDAIRY is developed in The Nederlands as a standard interface for data exchange with dairy companies.
 The eDAIRY REST Json interface is to be used for digital machine-to-machine data exchange with dairy companies (cow milk as well as goat milk), for instance between:
 
