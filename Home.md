@@ -49,29 +49,25 @@ Documentation:
 * eDAIRY Class Model, htm-version. After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
 * eDAIRY code lists
 
-eDAIRY architecture
+## eDAIRY architecture
 It is agreed is that different dairy companies support exactly the same REST Json calls to publish and gather their data, but they are free in how their web-services should be approached; via an intermediate platform or peer-to-peer. For the Dutch situation several dairy companies use the cloud routing service JoinData to allow third party applications to retrieve data, other dairy companies might allow a direct connection to their web services.
 
 The messages need to be pulled by the data consumer from the data sources, in this case from the REST Json services of the dairy company.
 
-Standard messages
-Json standard messages
+# Standard messages
+## Json standard messages
 Based on the class model, three standard Json messages are implemented. See the examples of the Json standard messages and the Json schema’s. 
 The zip-file contains:
 
-Json example eDAIRY Delivery
-
-Json example eDAIRY Quality
-
-Json example eDAIRY Invoice
+* Json example eDAIRY Delivery
+* Json example eDAIRY Quality
+* Json example eDAIRY Invoice
 
 These Json examples are based on the following Json schema’s:
 
-Json schema eDAIRY Delivery
-
-Json schema eDAIRY Quality
-
-Json schema eDAIRY Invoice
+* Json schema eDAIRY Delivery
+* Json schema eDAIRY Quality
+* Json schema eDAIRY Invoice
 
 In case of using JoinData as a data-hub to exchange dairy-data, relevant links are:
 
