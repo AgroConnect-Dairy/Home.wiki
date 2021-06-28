@@ -33,7 +33,7 @@ For this, functional and technical requirements were drafted (only available in 
 * Requirements Berichtenset EDI-Zuivel nw
 * Specificatie datauitwisseling EDI-Zuivel nw
 
-#eDAIRY design
+# eDAIRY design
 ## eDAIRY class model
 The eDAIRY class model is developed using Enterprise Architect as a modelling and publishing tool. The Enterprise Architect source file is to be downloaded as an EA-file. The definitions of the classes and of all data elements are published in a pdf-report as well (the ‘eDAIRY Class Model’ report is an export from the EA-source file). 
 The class diagrams of the three main messages (Delivery , Quality and Invoice) are published as separate diagrams.
