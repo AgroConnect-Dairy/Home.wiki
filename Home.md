@@ -71,55 +71,46 @@ These Json examples are based on the following Json schema’s:
 
 In case of using JoinData as a data-hub to exchange dairy-data, relevant links are:
 
-Developer Center JoinData: provides a full instruction of how to implement the JoinData REST Json API’s.
-
-Available JoinData API's for Dairy: provides an overview of the available JoinData API-calls that are relevant for dairy production, including the specifications of the REST Json calls.
-
-GitHub Specifications ICAR standards.
+* Developer Center JoinData: provides a full instruction of how to implement the JoinData REST Json API’s.
+* Available JoinData API's for Dairy: provides an overview of the available JoinData API-calls that are relevant for dairy production, including the specifications of the REST Json calls.
+* GitHub Specifications ICAR standards.
 
 For error messaging and other types of responses to requests, the global standard response to a REST call is leading:
 Each call results in either:
 
-a response with the requested payload (a body with content);
-
-a standard status message, indicating the status of the processing of the request (successful of not successful).
+* a response with the requested payload (a body with content);
+* a standard status message, indicating the status of the processing of the request (successful of not successful).
 
 For the specifications of the standards REST status codes see: https://restfulapi.net/http-status-codes/ .
 
-UBL standard invoice
+## UBL standard invoice
 The digital self billing invoice from the dairy company to the farmer or to his accountant, can be retrieved in two different syntaxes:
 
-as the Json eDAIRY Invoice
-
-as a UBL-xml eDAIRY Invoice
+* as the Json eDAIRY Invoice
+* as a UBL-xml eDAIRY Invoice
 
 UBL stands for Universal Business Language (an OASIS standard message). The UBL standard messages (Order, DespatchAdvice, Invoice) are globally used at a large scale for digital data exchange in supply chains.
 
 Documentation UBL-xml eDAIRY Invoice:
 
-Mapping keuzes Zuivel-factuur naar UBL v2.1 (pdf format)
+* Mapping keuzes Zuivel-factuur naar UBL v2.1 (pdf format)
+* Implementation guideline UBL-xml eDAIRY (pdf format)
+* Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice (zip file)
 
-Implementation guideline UBL-xml eDAIRY (pdf format)
-
-Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice (zip file)
-
-Onboarding, step by step
+# Onboarding, step by step
  
 
-Use case “data consumer solution provider”
+## Use case “data consumer solution provider”
 
 As a data consumer, I would like to make use of the new REST Json API to get data about the milk deliveries of my clients and to exchange other type of data with my client’s dairy company.
 
 The dairy data are provided by either:
 
-Royal Friesland Campina (RFC)
-
-Elda (goat milk)
-
-Qlip (Partico members and other dairy companies)
+1. Royal Friesland Campina (RFC)
+1. Elda (goat milk)
+1. Qlip (Partico members and other dairy companies)
 
 In case of RFC:
-
 RFC makes use of JoinData to exchange data with third parties.
 
 As a data consumer solution provider, make sure you are connected to JoinData. If not so, contact JoinData to get connected.
