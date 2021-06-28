@@ -133,7 +133,16 @@ RFC makes use of JoinData to exchange data with third parties.
 
 The table below shows the persons involved in developing and maintaining the standards and in supporting the implementation.
 
-<<insert tabel>>
+* Royal FrieslandCampina, Gerrit Smeenk: As chairman of the eDAIRY-working group and maintenance committee. gerrit.smeenk@frieslandcampina.com
+* Royal FrieslandCampina, Jan Hoogenberg: For support in connection to the RFC eDAIRY data service. jan.hoogenberg@frieslandcampina.com
+* Qlip, Wim Kwakman: For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies.
+kwakman@qlip.nl
+* CRV, Erwin Speybroeck: As REST Json expert in data exchange with breedingorganization CRV and for implementing the ICAR standard. erwin.speybroeck@crv4all.com
+* Elda, VSM, Johan Vloet: For support in connecting to the Elda data services for goat dairy data. johan@ruma-vsm.nl
+* JoinData, Arjan Lamers: For explaining how to implement JoinData for managing permissions and getting access to the web services of the data providers. 
+arjan@join-data.nl
+* AgroConnect, Conny Graumans: For explaining the eDAIRY class model, and the Json standard eDAIRY messages. info@agroconnect.nl 
+
 
 ## Issue and change management
 Change requests regarding the content of the standard messages can be addressed to the secretary of the AgroConnect work group Dairy at info@agroconnect.nl.
