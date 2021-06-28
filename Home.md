@@ -11,14 +11,12 @@ The eDAIRY REST Json interface is to be used for digital machine-to-machine data
 * the farmer’s feed supplier and the dairy company
 * the farmer’s breeding organisation and the dairy company
 
-eDAIRY message types
+## eDAIRY message types
 To be able to provide the DAIRY data, depending on the role and the permissions of the requesting party, three different message types are specified:
 
-eDAIRY Delivery message
-
-eDAIRY Quality message
-
-eDAIRY Invoice message
+* eDAIRY Delivery message
+* eDAIRY Quality message
+* eDAIRY Invoice message
 
 The Delivery message is to retrieve data about each milk delivery by each farmer; it is mainly about the delivery date-time and the quantity of delivered milk.
 The Quality message is to retrieve data about the quality of the delivered milk; it concerns for instance the amount of protein, fat, lactose, etc.
