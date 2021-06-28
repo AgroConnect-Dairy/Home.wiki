@@ -24,38 +24,30 @@ The Invoice message reports the details about the payments of each milk delivery
 
 All three messages are based on the same overall data model (the same UML class model).
 
-Transition, from EDI-Zuivel to eDAIRY
+## Transition, from EDI-Zuivel to eDAIRY
 The eDAIRY message set is developed to replace, in time, the existing Dutch EDI-Zuivel standard messages.
 Besides the standard eDAIRY REST Json messages, eDAIRY also covers the agreements about the architecture / infrastructure and protocol to be used for sharing the data.
 For this, functional and technical requirements were drafted (only available in Dutch language):
 
-EDI-Zuivel nw berichtenset, uitgangspunten & randvoorwaarden
+* EDI-Zuivel nw berichtenset, uitgangspunten & randvoorwaarden
+* Requirements Berichtenset EDI-Zuivel nw
+* Specificatie datauitwisseling EDI-Zuivel nw
 
-Requirements Berichtenset EDI-Zuivel nw
-
-Specificatie datauitwisseling EDI-Zuivel nw
-
-eDAIRY design
-eDAIRY class model
+#eDAIRY design
+## eDAIRY class model
 The eDAIRY class model is developed using Enterprise Architect as a modelling and publishing tool. The Enterprise Architect source file is to be downloaded as an EA-file. The definitions of the classes and of all data elements are published in a pdf-report as well (the ‘eDAIRY Class Model’ report is an export from the EA-source file). 
 The class diagrams of the three main messages (Delivery , Quality and Invoice) are published as separate diagrams.
 Occasionally a data element definition refers to a specific code list (enumeration) that is to be used. The eDAIRY code lists are published in a separate zip-file.
 
 Documentation:
 
-Enterprise Architect source file eDAIRY class model
-
-Class diagram eDAIRY Delivery message 
-
-Class diagram eDAIRY Quality message 
-
-Class diagram eDAIRY Invoice message
-
-eDAIRY Class Model, pdf-report
-
-eDAIRY Class Model, htm-version. After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
-
-eDAIRY code lists
+* Enterprise Architect source file eDAIRY class model
+* Class diagram eDAIRY Delivery message 
+* Class diagram eDAIRY Quality message 
+* Class diagram eDAIRY Invoice message
+* eDAIRY Class Model, pdf-report
+* eDAIRY Class Model, htm-version. After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
+* eDAIRY code lists
 
 eDAIRY architecture
 It is agreed is that different dairy companies support exactly the same REST Json calls to publish and gather their data, but they are free in how their web-services should be approached; via an intermediate platform or peer-to-peer. For the Dutch situation several dairy companies use the cloud routing service JoinData to allow third party applications to retrieve data, other dairy companies might allow a direct connection to their web services.
