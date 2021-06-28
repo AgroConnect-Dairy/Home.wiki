@@ -141,55 +141,9 @@ In case of Elda:
 
 The table below shows the persons involved in developing and maintaining the standards and in supporting the implementation.
 
-name organisation / company
+<<insert tabel>>
 
-name person
-
-task / role description
-
-email address
-
-Royal FrieslandCampina
-
-Ivo Holmer
-
-For support in connection to the RFC eDAIRY data service.
-
-Ivo.Holmer@frieslandcampina.com
-
-Qlip
-
-Wim Kwakman
-
-For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies.
-
-kwakman@qlip.nl
-
-Elda, VSM
-
-Johan Vloet
-
-For support in connecting to the Elda data services for goat dairy data.
-
-johan@ruma-vsm.nl
-
-JoinData
-
-Arjan Lamers
-
-For explaining how to implement JoinData for managing permissions and getting access to the web services of the data providers.
-
-arjan@join-data.nl
-
-AgroConnect
-
-Conny Graumans
-
-For explaining the eDAIRY class model, and the Json standard eDAIRY messages.
-
-info@agroconnect.nl 
-
-Issue and change management
+## Issue and change management
 Change requests regarding the content of the standard messages can be addressed to the secretary of the AgroConnect work group Dairy at info@agroconnect.nl.
 
 Issues regarding connecting to the application / platform that provides the dairy data should be addressed to respectively JoinData, Qlip, Elda. 
