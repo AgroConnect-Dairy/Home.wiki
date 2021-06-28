@@ -71,9 +71,9 @@ These Json examples are based on the following Json schema’s:
 
 In case of using JoinData as a data-hub to exchange dairy-data, relevant links are:
 
-* Developer Center JoinData: provides a full instruction of how to implement the JoinData REST Json API’s.
-* Available JoinData API's for Dairy: provides an overview of the available JoinData API-calls that are relevant for dairy production, including the specifications of the REST Json calls.
-* GitHub Specifications ICAR standards.
+* [Developer Center JoinData](https://www.join-data.nl/developers): provides a full instruction of how to implement the JoinData REST Json API’s.
+* [Available JoinData API's for Dairy](https://integration.join-data.net/api/docs#datahub-api): provides an overview of the available JoinData API-calls that are relevant for dairy production, including the specifications of the REST Json calls.
+* [GitHub Specifications ICAR standards](https://github.com/adewg/ICAR/wiki).
 
 For error messaging and other types of responses to requests, the global standard response to a REST call is leading:
 Each call results in either:
@@ -93,9 +93,9 @@ UBL stands for Universal Business Language (an OASIS standard message). The UBL 
 
 Documentation UBL-xml eDAIRY Invoice:
 
-* Mapping keuzes Zuivel-factuur naar UBL v2.1 (pdf format)
-* Implementation guideline UBL-xml eDAIRY (pdf format)
-* Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice (zip file)
+* [Mapping keuzes Zuivel-factuur naar UBL v2.1 (pdf format)](http://www.agroconnect.nl/LinkClick.aspx?fileticket=bc9FTiUnq7M%3d&portalid=10)
+* [Implementation guideline UBL-xml eDAIRY (pdf format)](http://www.agroconnect.nl/LinkClick.aspx?fileticket=AVJmjnXfy6c%3d&portalid=10)
+* [Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice (zip file)](http://www.agroconnect.nl/LinkClick.aspx?fileticket=AVJmjnXfy6c%3d&portalid=10)
 
 # Onboarding, step by step
  
