@@ -56,7 +56,7 @@ The messages need to be pulled by the data consumer from the data sources, in th
 
 # Standard messages
 ## Json standard messages
-Based on the class model, three standard Json messages are implemented. [See the examples of the Json standard messages and the Json schema’s for](https://github.com/AgroConnect-Dairy/Home/tree/main/examples): 
+Based on the class model, three standard Json messages are implemented. See the [examples of the Json standard messages](https://github.com/AgroConnect-Dairy/Home/tree/main/examples): 
 
 * Json example eDAIRY Delivery
 * Json example eDAIRY Quality
