@@ -30,7 +30,7 @@ Besides the standard eDAIRY REST Json messages, eDAIRY also covers the agreement
 For this, functional and technical requirements were drafted (only available in Dutch language):
 
 * [EDI-Zuivel nw berichtenset, uitgangspunten & randvoorwaarden](https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/180625.EDI-Zuivel%20nw%20berichtenset%2C%20uitgangspunten%20%26%20randvoorwaarden.pdf)
-* [Requirements Berichtenset EDI-Zuivel nw](http://https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/181025.Requirements%20Berichtenset%20EDI-Zuivel%20nw%2C%20v18p13.pdf)
+* [Requirements Berichtenset EDI-Zuivel nw](https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/181025.Requirements%20Berichtenset%20EDI-Zuivel%20nw%2C%20v18p13.pdf)
 * [Specificatie datauitwisseling EDI-Zuivel nw](http://www.agroconnect.nl/LinkClick.aspx?fileticket=-V2suz3kMX8%3d&portalid=10)
 
 # eDAIRY design
