@@ -29,7 +29,7 @@ The eDAIRY message set is developed to replace, in time, the existing Dutch EDI-
 Besides the standard eDAIRY REST Json messages, eDAIRY also covers the agreements about the architecture / infrastructure and protocol to be used for sharing the data.
 For this, functional and technical requirements were drafted (only available in Dutch language):
 
-* [EDI-Zuivel nw berichtenset, uitgangspunten & randvoorwaarden](http://www.agroconnect.nl/LinkClick.aspx?fileticket=m5bit3drldE%3d&portalid=10)
+* [EDI-Zuivel nw berichtenset, uitgangspunten & randvoorwaarden](https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/180625.EDI-Zuivel%20nw%20berichtenset%2C%20uitgangspunten%20%26%20randvoorwaarden.pdf)
 * [Requirements Berichtenset EDI-Zuivel nw](http://www.agroconnect.nl/LinkClick.aspx?fileticket=kMGHGybGcJk%3d&portalid=10)
 * [Specificatie datauitwisseling EDI-Zuivel nw](http://www.agroconnect.nl/LinkClick.aspx?fileticket=-V2suz3kMX8%3d&portalid=10)
 
