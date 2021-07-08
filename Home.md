@@ -31,7 +31,7 @@ For this, functional and technical requirements were drafted (only available in 
 
 * [EDI-Zuivel nw berichtenset, uitgangspunten & randvoorwaarden](https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/180625.EDI-Zuivel%20nw%20berichtenset%2C%20uitgangspunten%20%26%20randvoorwaarden.pdf)
 * [Requirements Berichtenset EDI-Zuivel nw](https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/181025.Requirements%20Berichtenset%20EDI-Zuivel%20nw%2C%20v18p13.pdf)
-* [Specificatie datauitwisseling EDI-Zuivel nw](http://www.agroconnect.nl/LinkClick.aspx?fileticket=-V2suz3kMX8%3d&portalid=10)
+* [Specificatie datauitwisseling EDI-Zuivel nw](https://github.com/AgroConnect-Dairy/Home/blob/main/guidelines/design%20principles/190301.Specificatie%20datauitwisseling%20EDI-Zuivel%20nw%2C%20v19p04.pdf)
 
 # eDAIRY design
 ## eDAIRY class model
