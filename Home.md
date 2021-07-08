@@ -47,7 +47,7 @@ Documentation:
 > * [Class diagram eDAIRY Invoice message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/200504.Class%20Model%20eDAIRY%20Payment.png)
 * [eDAIRY Class Model, pdf-report](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/pdf%20reports/210104.ClassDiagram%20eDAIRY%2C%20v2021p01.pdf)
 * [eDAIRY Class Model, htm-version](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/htm%20versions/20210104%2CeDAIRY%20Class%20Model%20html.zip). After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
-* [eDAIRY code lists](http://www.agroconnect.nl/LinkClick.aspx?fileticket=VKHI6g2Pxw4%3d&portalid=10)
+* [eDAIRY code lists](https://github.com/AgroConnect-Dairy/Home/tree/main/enums)
 
 ## eDAIRY architecture
 It is agreed is that different dairy companies support exactly the same REST Json calls to publish and gather their data, but they are free in how their web-services should be approached; via an intermediate platform or peer-to-peer. For the Dutch situation several dairy companies use the cloud routing service JoinData to allow third party applications to retrieve data, other dairy companies might allow a direct connection to their web services.
