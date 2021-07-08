@@ -92,9 +92,9 @@ UBL stands for Universal Business Language (an OASIS standard message). The UBL 
 
 Documentation UBL-xml eDAIRY Invoice:
 
-* [Mapping keuzes Zuivel-factuur naar UBL v2.1 (pdf format)](http://www.agroconnect.nl/LinkClick.aspx?fileticket=bc9FTiUnq7M%3d&portalid=10)
-* [Implementation guideline UBL-xml eDAIRY (pdf format)](http://www.agroconnect.nl/LinkClick.aspx?fileticket=AVJmjnXfy6c%3d&portalid=10)
-* [Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice (zip file)](http://www.agroconnect.nl/LinkClick.aspx?fileticket=AVJmjnXfy6c%3d&portalid=10)
+* [Mapping keuzes Zuivel-factuur naar UBL v2.1 (pdf format)](https://github.com/AgroConnect-Dairy/Home/blob/main/ubl-invoice/design%20principles/200225.Mapping%20keuzes%20Zuivel-factuur%20naar%20UBL%20v2.1%2C%20v20p01.pdf)
+* [Implementation guideline UBL-xml eDAIRY (pdf format)](https://github.com/AgroConnect-Dairy/Home/blob/main/ubl-invoice/implementation%20guideline/201008.UBL-invoice%20v2.1%2C%20implementation%20guideline%20eDAIRY.pdf)
+* [Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice (zip file)](https://github.com/AgroConnect-Dairy/Home/tree/main/ubl-invoice/schema%20definitions%2C%20xsd's)
 
 # Onboarding, step by step
  
