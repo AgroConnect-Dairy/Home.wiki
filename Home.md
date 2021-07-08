@@ -130,7 +130,7 @@ RFC makes use of JoinData to exchange data with third parties.
 
 …..
 
-The table below shows the persons involved in developing and maintaining the standards and in supporting the implementation.
+The people involved in developing and maintaining the standard and in supporting the implementation are.
 
 * Royal FrieslandCampina, Gerrit Smeenk: As chairman of the eDAIRY-working group and maintenance committee. gerrit.smeenk@frieslandcampina.com
 * Royal FrieslandCampina, Jan Hoogenberg: For support in connection to the RFC eDAIRY data service. jan.hoogenberg@frieslandcampina.com
