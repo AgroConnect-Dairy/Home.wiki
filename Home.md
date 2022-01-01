@@ -41,7 +41,7 @@ Occasionally a data element definition refers to a specific code list (enumerati
 
 Documentation:
 
-* [Enterprise Architect source file eDAIRY class model](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/20210627.Class%20Model%20eDAIRY_v2021p01.eap)
+* [Enterprise Architect source file eDAIRY class model](https://github.com/AgroConnect-Dairy/Home/tree/main/enterprise%20architect/EA%20source%20files)
 > * [Class diagram eDAIRY Delivery message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/210104.Class%20Model%20eDAIRY%20Delivery.png)
 > * [Class diagram eDAIRY Quality message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/210104.Class%20Model%20eDAIRY%20Quality.png)
 > * [Class diagram eDAIRY Invoice message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/200504.Class%20Model%20eDAIRY%20Payment.png)
