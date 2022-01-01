@@ -45,8 +45,7 @@ Documentation:
 > * [Class diagram eDAIRY Delivery message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/210104.Class%20Model%20eDAIRY%20Delivery.png)
 > * [Class diagram eDAIRY Quality message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/210104.Class%20Model%20eDAIRY%20Quality.png)
 > * [Class diagram eDAIRY Invoice message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/200504.Class%20Model%20eDAIRY%20Payment.png)
-* [eDAIRY Class Model, pdf-report](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/pdf%20reports/210104.ClassDiagram%20eDAIRY%2C%20v2021p01.pdf)
-* [eDAIRY Class Model, htm-version](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/htm%20versions/20210104%2CeDAIRY%20Class%20Model%20html.zip). After downloading and un-packing the zip-file, use Internet Explorer to open the htm-version (allow blocked content) and to browse through the content. Start with EARoot → EA1.htm.
+* [eDAIRY Class Model, html-version](https://www.agroconnect.nl/Portals/10/EnterpriseArchitect/eDAIRY/v1_1/index.html).
 * [eDAIRY code lists](https://github.com/AgroConnect-Dairy/Home/tree/main/enums)
 
 ## eDAIRY architecture
