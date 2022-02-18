@@ -35,18 +35,12 @@ For this, functional and technical requirements were drafted (only available in 
 
 # eDAIRY design
 ## eDAIRY class model
-The eDAIRY class model is developed using Enterprise Architect as a modelling and publishing tool. The Enterprise Architect source file is to be downloaded as an EA-file. The definitions of the classes and of all data elements are published in a pdf-report as well (the ‘eDAIRY Class Model’ report is an export from the EA-source file). 
-The class diagrams of the three main messages (Delivery , Quality and Invoice) are published as separate diagrams.
-Occasionally a data element definition refers to a specific code list (enumeration) that is to be used. The eDAIRY code lists are published in a separate zip-file.
+The eDAIRY class model is developed using Enterprise Architect as a modelling and publishing tool. The Enterprise Architect source file is to be downloaded as an EA-file. The definitions of the classes and of all data elements are published as an html version of the Enterprise Architect model. 
+In de class model, a data element definition might refer to a specific code list (enumeration). The eDAIRY code lists are published in a separate zip-file.
 
 Documentation:
 
-* [Enterprise Architect source file eDAIRY class model](https://github.com/AgroConnect-Dairy/Home/tree/main/enterprise%20architect/EA%20source%20files)
-> * [Class diagram eDAIRY Delivery message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/20220101.Class%20model/20220101.Class%20Model%20eDAIRY%20Delivery.png)
-> * [Class diagram eDAIRY Quality message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/20220101.Class%20model/20220101.Class%20Model%20eDAIRY%20Quality.png)
-> * [Class diagram eDAIRY Invoice message](https://github.com/AgroConnect-Dairy/Home/blob/main/enterprise%20architect/class%20diagrams/20220101.Class%20model/20220101.Class%20Model%20eDAIRY%20Invoice.png)
-* [eDAIRY Class Model, html-version](https://www.agroconnect.nl/Portals/10/EnterpriseArchitect/eDAIRY/v1_1/index.html).
-* [eDAIRY code lists](https://github.com/AgroConnect-Dairy/Home/tree/main/enums)
+* [Html version of the Enterprise Architect eDAIRY class model](https://www.agroconnect.nl/Portals/10/EnterpriseArchitect/eDAIRY/v1_1/index.html)
 
 ## eDAIRY architecture
 It is agreed is that different dairy companies support exactly the same REST Json calls to publish and gather their data, but they are free in how their web-services should be approached; via an intermediate platform or peer-to-peer. For the Dutch situation several dairy companies use the cloud routing service JoinData to allow third party applications to retrieve data, other dairy companies might allow a direct connection to their web services.
