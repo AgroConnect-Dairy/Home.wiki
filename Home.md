@@ -99,7 +99,6 @@ As a data consumer, I would like to make use of the new REST Json API to get dat
 The dairy data are provided by either:
 
 1. Royal Friesland Campina (RFC)
-1. Elda (goat milk)
 1. Qlip (Partico members and other dairy companies)
 
 ### In case of RFC
