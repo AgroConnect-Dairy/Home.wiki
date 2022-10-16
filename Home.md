@@ -89,6 +89,10 @@ Documentation UBL-xml eDAIRY Invoice:
 * [Implementation guideline UBL-xml eDAIRY (pdf format)](https://github.com/AgroConnect-Dairy/Home/blob/main/ubl-invoice/implementation%20guideline/201008.UBL-invoice%20v2.1%2C%20implementation%20guideline%20eDAIRY.pdf)
 * [Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice](https://github.com/AgroConnect-Dairy/Home/tree/main/ubl-invoice/schema%20definitions%2C%20xsd's)
 
+# Differences Qlip versus RFC
+
+
+
 # Onboarding, step by step
  
 
