@@ -101,8 +101,8 @@ The dairy data are provided by either:
 1. Royal Friesland Campina (RFC)
 1. Qlip (Partico members and other dairy companies)
 
-### In case of RFC
-RFC makes use of JoinData to exchange data with third parties.
+### JoinData
+Both RFC and Qlip make use of JoinData to provide access to the data.
 
 * As a data consumer solution provider, make sure you are connected to JoinData. If not so, contact JoinData to get connected.
 * As a data consumer solution provider, make sure that your clients are connected to JoinData. If they are not, inform them to contact JoinData to get connected.
@@ -114,24 +114,17 @@ RFC makes use of JoinData to exchange data with third parties.
 * As a solution provider, develop the API connection.
 * As a solution provider contact JoinData to get instructions about the Development, Testing, Acceptance and Production (DTAP) process; schedule these phases.
 
-### In case of Qlip
 
-…..
 
-### In case of Elda
-
-…..
-
-The people involved in developing and maintaining the standard and in supporting the implementation are.
+The persons involved in developing and maintaining the standard and in supporting the implementation are.
 
 * Royal FrieslandCampina, Gerrit Smeenk: As chairman of the eDAIRY-working group and maintenance committee. gerrit.smeenk@frieslandcampina.com
 * Royal FrieslandCampina, Jan Hoogenberg: For support in connection to the RFC eDAIRY data service. jan.hoogenberg@frieslandcampina.com
-* Qlip, Wim Kwakman: For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies.
-kwakman@qlip.nl
+* Qlip, Floris Ruiterkamp:For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies and for Elda.
+ruiterkamp@qlip.nl
 * CRV, Erwin Speybroeck: As REST Json expert in data exchange with breedingorganization CRV and for implementing the ICAR standard. erwin.speybroeck@crv4all.com
-* Elda, VSM, Johan Vloet: For support in connecting to the Elda data services for goat dairy data. johan@ruma-vsm.nl
-* JoinData, Arjan Lamers: For explaining how to implement JoinData for managing permissions and getting access to the web services of the data providers. 
-arjan@join-data.nl
+* JoinData, Gijs Nijman: For explaining how to implement JoinData for managing permissions and getting access to the APIs of the data providers. 
+Gijs@join-data.nl
 * AgroConnect, Conny Graumans: For explaining the eDAIRY class model, and the Json standard eDAIRY messages. info@agroconnect.nl 
 
 
