@@ -122,7 +122,7 @@ Both RFC and Qlip make use of JoinData to provide access to the data.
 
 The persons involved in developing and maintaining the standard and in supporting the implementation are.
 
-* Royal FrieslandCampina, Gerrit Smeenk: As chairman of the eDAIRY-working group and maintenance committee. gerrit.smeenk@frieslandcampina.com
+* Royal FrieslandCampina, Esther Beuker: As chair of the eDAIRY-working group and maintenance committee. esther.beuker@frieslandcampina.com
 * Royal FrieslandCampina, Jan Hoogenberg: For support in connection to the RFC eDAIRY data service. jan.hoogenberg@frieslandcampina.com
 * Qlip, Floris Ruiterkamp:For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies and for Elda.
 ruiterkamp@qlip.nl
