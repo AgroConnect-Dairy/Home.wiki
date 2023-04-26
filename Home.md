@@ -123,12 +123,12 @@ Both RFC and Qlip make use of JoinData to provide access to the data.
 The persons involved in developing and maintaining the standard and in supporting the implementation are.
 
 * Royal FrieslandCampina, Esther Beuker: As chair of the eDAIRY-working group and maintenance committee. esther.beuker@frieslandcampina.com
-* Royal FrieslandCampina, Jan Hoogenberg: For support in connection to the RFC eDAIRY data service. jan.hoogenberg@frieslandcampina.com
+* Royal FrieslandCampina, Bob de Ruiter: For support in connection to the RFC eDAIRY data service. bob.deruiter@frieslandcampina.com
 * Qlip, Floris Ruiterkamp:For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies and for Elda.
 ruiterkamp@qlip.nl
 * CRV, Erwin Speybroeck: As REST Json expert in data exchange with breedingorganization CRV and for implementing the ICAR standard. erwin.speybroeck@crv4all.com
-* JoinData, Gijs Nijman: For explaining how to implement JoinData for managing permissions and getting access to the APIs of the data providers. 
-Gijs@join-data.nl
+* JoinData, Robbert Cazemier: For explaining how to implement JoinData for managing permissions and getting access to the APIs of the data providers. 
+robbert@join-data.nl
 * AgroConnect, Conny Graumans: For explaining the eDAIRY class model, and the Json standard eDAIRY messages. info@agroconnect.nl 
 
 
