@@ -55,7 +55,7 @@ Based on the class model, three standard Json messages are implemented. See the 
 * Json example eDAIRY Quality
 * Json example eDAIRY Invoice
 
-These Json examples are based on the following [Json schema’s](https://github.com/AgroConnect-Dairy/Home/tree/main/resources):
+These Json examples are based on the following [Json schema’s](https://github.com/AgroConnect-Dairy/Home/tree/main/json%20schemes/20230814.Json_schemes):
 
 * Json schema eDAIRY Delivery
 * Json schema eDAIRY Quality
