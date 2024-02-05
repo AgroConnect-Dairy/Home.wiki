@@ -40,7 +40,7 @@ In de class model, a data element definition might refer to a specific code list
 
 Documentation:
 
-* [Html version of the Enterprise Architect eDAIRY class model](https://www.agroconnect.nl/Portals/10/EnterpriseArchitect/eDAIRY/v1_2/index.html)
+* [Html version of the Enterprise Architect eDAIRY class model](https://www.agroconnect.nl/Portals/10/EnterpriseArchitect/eDAIRY/v1_1_0/index.html)
 
 ## eDAIRY architecture
 It is agreed is that different dairy companies support exactly the same REST Json calls to publish and gather their data, but they are free in how their web-services should be approached; via an intermediate platform or peer-to-peer. For the Dutch situation several dairy companies use the cloud routing service JoinData to allow third party applications to retrieve data, other dairy companies might allow a direct connection to their web services.
