@@ -49,17 +49,11 @@ The messages need to be pulled by the data consumer from the data sources, in th
 
 # Standard messages
 ## Json standard messages
-Based on the class model, three standard Json messages are implemented. See the [examples of the Json standard messages](https://github.com/AgroConnect-Dairy/Home/tree/main/examples): 
+Based on the class model, three standard Json messages are implemented. See the [Json schemas and examples of the Json standard messages](https://github.com/AgroConnect-Dairy/Home/tree/main/json%20schemes/20240204.Json_schema_examples): 
 
 * Json example eDAIRY Delivery
 * Json example eDAIRY Quality
 * Json example eDAIRY Invoice
-
-These Json examples are based on the following [Json schema’s](https://github.com/AgroConnect-Dairy/Home/tree/main/json%20schemes/20230814.Json_schemes):
-
-* Json schema eDAIRY Delivery
-* Json schema eDAIRY Quality
-* Json schema eDAIRY Invoice
 
 In case of using JoinData as a data-hub to exchange dairy-data, relevant links are:
 
