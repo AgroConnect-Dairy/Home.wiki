@@ -84,7 +84,7 @@ Documentation UBL-xml eDAIRY Invoice:
 * [Xml schema definitions UBL-xml eDAIRY message (plus example) for the UBL-xml eDAIRY invoice](https://github.com/AgroConnect-Dairy/Home/tree/main/ubl-invoice/schema%20definitions%2C%20xsd's)
 
 ## Differences Qlip versus RFC
-In the current version (v1_0) of the eDAIRY APIs there are small differences in requesting data from Qlip versus RFC. These are to be taken into account when implementing the eDAIRY API's. These differences are specified in [this document](https://github.com/AgroConnect-Dairy/Home/blob/main/differences%20Qlip%20versus%20RFC/20230829.eDairy_verschillen_Qlip_versus_RFC_v1.3.pdf).
+In the current version (v1_0) of the eDAIRY APIs there are small differences in requesting data from Qlip versus RFC. These are to be taken into account when implementing the eDAIRY API's. These differences are specified in [this document](https://github.com/AgroConnect-Dairy/Home/blob/main/differences%20Qlip%20versus%20RFC/20240402.eDairy_verschillen_Qlip_versus_RFC_v1.4.pdf).
 It is the intention, for the long run, to minimize these differences.
 
 # Onboarding, step by step
