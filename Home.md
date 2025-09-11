@@ -121,8 +121,8 @@ The persons involved in developing and maintaining the standard and in supportin
 * Qlip, Floris Ruiterkamp:For support in connection to Qlip’s eDAIRY data service. Qlip provides the data for the Partico dairy companies and for Elda.
 ruiterkamp@qlip.nl
 * CRV, Erwin Speybroeck: As REST Json expert in data exchange with breedingorganization CRV and for implementing the ICAR standard. erwin.speybroeck@crv4all.com
-* JoinData, Renze van de Kuilen: For explaining how to implement JoinData for managing permissions and getting access to the APIs of the data providers. 
-renze@join-data.nl
+* JoinData, Huub van Workum: For explaining how to implement JoinData for managing permissions and getting access to the APIs of the data providers. 
+huub@join-data.nl
 * AgroConnect, Conny Graumans: For explaining the eDAIRY class model, and the Json standard eDAIRY messages. info@agroconnect.nl 
 
 
