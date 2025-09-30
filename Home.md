@@ -59,7 +59,7 @@ In case of using JoinData as a data-hub to exchange dairy-data, relevant links a
 
 * [Developer Center JoinData](https://www.join-data.nl/developers): provides a full instruction of how to implement the JoinData REST Json API’s.
 * [Available JoinData API's for Dairy](https://integration.join-data.net/api/docs#datahub-api): provides an overview of the available JoinData API-calls that are relevant for dairy production, including the specifications of the REST Json calls.
-* [GitHub Specifications ICAR standards](https://github.com/adewg/ICAR/wiki).
+* [GitHub eDAIRY release notes](https://github.com/AgroConnect-Dairy/Home/tree/main/release%20notes/v2_0_0/Final).
 
 For error messaging and other types of responses to requests, the global standard response to a REST call is leading:
 Each call results in either:
